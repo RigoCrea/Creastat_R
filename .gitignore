@@ -1,0 +1,11 @@
+# R session files
+.RData
+.Rhistory
+.Ruserdata
+.Rproj.user/
+
+# Language chosen with the IT / ENG button: the program creates it
+lingua.txt
+
+# Python bytecode (tests/collaudo_chiusura.py)
+__pycache__/
